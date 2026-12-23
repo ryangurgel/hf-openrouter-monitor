@@ -1,9 +1,6 @@
 __pycache__/
 *.pyc
-_check_app.js
-_shot.png
 dashboard.html
-dashboard_template.html
-chart.umd.min.js
+_preview*.png
 .DS_Store
 Thumbs.db

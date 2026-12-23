@@ -41,7 +41,9 @@ import re
 import sys
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+
+BRT = timezone(timedelta(hours=-3))
 
 HF_PAGE_URL = "https://huggingface.co/inference/models?asc_sort=pricingOutput"
 OR_RANKINGS_URL = "https://openrouter.ai/rankings"
@@ -114,7 +116,7 @@ def read_last_success() -> datetime | None:
 def log_line(msg: str):
     try:
         os.makedirs(STATE_DIR, exist_ok=True)
-        now = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        now = datetime.now(BRT).strftime("%Y-%m-%d %H:%M:%S")
         with open(LOG_PATH, "a", encoding="utf-8") as f:
             f.write(f"[{now}] {msg}\n")
         with open(LOG_PATH, encoding="utf-8") as f:
@@ -163,6 +165,14 @@ def iter_rsc_queries(full_rsc: str):
             pos = end
         except Exception:
             pos = idx + 20
+
+
+def _tok_share(cat: dict):
+    """O bloco 'tokens' do taskSpend reutiliza a chave spendShare para a fatia de tokens."""
+    v = cat.get("tokenShare")
+    if v is None:
+        v = cat.get("spendShare")
+    return round(float(v), 6) if v is not None else ""
 
 
 def fmt_val(v):
@@ -597,7 +607,7 @@ def collect_openrouter(now_iso: str, do_hourly: bool, do_daily: bool):
                 key,
                 sc.get("label") or tc.get("label") or key,
                 round(float(sc["spendShare"]), 6) if sc.get("spendShare") is not None else "",
-                round(float(tc["tokenShare"]), 6) if tc.get("tokenShare") is not None else "",
+                _tok_share(tc),
             ])
         append_csv(
             TASK_SPEND_DAILY_PATH,
@@ -890,7 +900,7 @@ def run():
     if not force and not scheduled:
         last = read_last_success()
         if last is not None:
-            age = (datetime.now() - last).total_seconds()
+            age = (datetime.now(BRT).replace(tzinfo=None) - last).total_seconds()
             if age < MIN_INTERVAL_S:
                 return
     main(force=force)
