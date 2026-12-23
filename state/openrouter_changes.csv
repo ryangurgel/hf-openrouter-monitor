@@ -85,3 +85,11 @@ ts,type,entity,field,old,new
 2026-12-23T09:13:26+00:00,app_rank,Freebuff,rank,25,26
 2026-12-23T09:13:26+00:00,app_entered,Sekai Agent,rank,fora,29
 2026-12-23T09:13:26+00:00,app_left,Perplexity AI,rank,29,fora
+2026-12-23T16:43:52+00:00,app_rank,HighLevel,rank,16,15
+2026-12-23T16:43:52+00:00,app_rank,openhands,rank,15,16
+2026-12-23T16:43:52+00:00,app_rank,HackerAI,rank,21,19
+2026-12-23T16:43:52+00:00,app_rank,"Hello Minds, powered by Ethoswarm",rank,25,22
+2026-12-23T16:43:52+00:00,app_rank,Freebuff,rank,26,23
+2026-12-23T16:43:52+00:00,app_rank,nous-research-api,rank,20,26
+2026-12-23T16:43:52+00:00,app_rank,Sekai Agent,rank,29,28
+2026-12-23T16:43:52+00:00,app_rank,BioResearchBot,rank,19,29
