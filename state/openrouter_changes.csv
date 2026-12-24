@@ -113,3 +113,17 @@ ts,type,entity,field,old,new
 2026-12-24T01:58:25+00:00,app_rank,Orbio,rank,28,25
 2026-12-24T01:58:25+00:00,app_rank,Sekai Agent,rank,26,27
 2026-12-24T01:58:25+00:00,app_rank,descript,rank,27,28
+2026-12-24T08:42:05+00:00,app_rank,Strix,rank,7,6
+2026-12-24T08:42:05+00:00,app_rank,kilo-code,rank,6,7
+2026-12-24T08:42:05+00:00,app_rank,openclaw,rank,13,12
+2026-12-24T08:42:05+00:00,app_rank,openhands,rank,15,14
+2026-12-24T08:42:05+00:00,app_rank,HighLevel,rank,14,15
+2026-12-24T08:42:05+00:00,app_rank,Perplexity AI,rank,19,18
+2026-12-24T08:42:05+00:00,app_rank,portkey-ai,rank,18,19
+2026-12-24T08:42:05+00:00,app_rank,Orbio,rank,25,22
+2026-12-24T08:42:05+00:00,app_rank,"Hello Minds, powered by Ethoswarm",rank,23,24
+2026-12-24T08:42:05+00:00,app_entered,stage1-hard-holdouts-ds41-flash,rank,fora,25
+2026-12-24T08:42:05+00:00,app_entered,Prime Intellect,rank,fora,26
+2026-12-24T08:42:05+00:00,app_rank,Freebuff,rank,24,27
+2026-12-24T08:42:05+00:00,app_left,Sekai Agent,rank,27,fora
+2026-12-24T08:42:05+00:00,app_left,descript,rank,28,fora
