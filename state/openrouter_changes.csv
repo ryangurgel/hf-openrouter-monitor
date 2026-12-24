@@ -127,3 +127,14 @@ ts,type,entity,field,old,new
 2026-12-24T08:42:05+00:00,app_rank,Freebuff,rank,24,27
 2026-12-24T08:42:05+00:00,app_left,Sekai Agent,rank,27,fora
 2026-12-24T08:42:05+00:00,app_left,descript,rank,28,fora
+2026-12-24T15:57:30+00:00,app_rank,stage1-hard-holdouts-ds41-flash,rank,25,15
+2026-12-24T15:57:30+00:00,app_rank,HighLevel,rank,15,16
+2026-12-24T15:57:30+00:00,app_rank,isekai-zero,rank,16,17
+2026-12-24T15:57:30+00:00,app_rank,Perplexity AI,rank,18,19
+2026-12-24T15:57:30+00:00,app_rank,Orbio,rank,22,20
+2026-12-24T15:57:30+00:00,app_rank,HackerAI,rank,20,21
+2026-12-24T15:57:30+00:00,app_rank,Prime Intellect,rank,26,22
+2026-12-24T15:57:30+00:00,app_rank,portkey-ai,rank,19,23
+2026-12-24T15:57:30+00:00,app_entered,langchain,rank,fora,25
+2026-12-24T15:57:30+00:00,app_rank,Freebuff,rank,27,26
+2026-12-24T15:57:30+00:00,app_left,"Hello Minds, powered by Ethoswarm",rank,24,fora
