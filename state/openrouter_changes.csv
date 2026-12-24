@@ -103,3 +103,13 @@ ts,type,entity,field,old,new
 2026-12-23T21:39:01+00:00,app_entered,Orbio,rank,fora,28
 2026-12-23T21:39:01+00:00,app_left,nous-research-api,rank,26,fora
 2026-12-23T21:39:01+00:00,app_left,BioResearchBot,rank,29,fora
+2026-12-24T01:58:25+00:00,app_rank,Strix,rank,8,7
+2026-12-24T01:58:25+00:00,app_rank,codex,rank,7,8
+2026-12-24T01:58:25+00:00,app_rank,isekai-zero,rank,18,16
+2026-12-24T01:58:25+00:00,app_rank,portkey-ai,rank,16,18
+2026-12-24T01:58:25+00:00,app_rank,Perplexity AI,rank,25,19
+2026-12-24T01:58:25+00:00,app_rank,HackerAI,rank,19,20
+2026-12-24T01:58:25+00:00,app_rank,"Hello Minds, powered by Ethoswarm",rank,22,23
+2026-12-24T01:58:25+00:00,app_rank,Orbio,rank,28,25
+2026-12-24T01:58:25+00:00,app_rank,Sekai Agent,rank,26,27
+2026-12-24T01:58:25+00:00,app_rank,descript,rank,27,28
