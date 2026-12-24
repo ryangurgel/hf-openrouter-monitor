@@ -138,3 +138,15 @@ ts,type,entity,field,old,new
 2026-12-24T15:57:30+00:00,app_entered,langchain,rank,fora,25
 2026-12-24T15:57:30+00:00,app_rank,Freebuff,rank,27,26
 2026-12-24T15:57:30+00:00,app_left,"Hello Minds, powered by Ethoswarm",rank,24,fora
+2026-12-24T21:14:41+00:00,app_rank,openclaw,rank,12,13
+2026-12-24T21:14:41+00:00,app_entered,stage1-hard-ds41-airgap-canary50,rank,fora,15
+2026-12-24T21:14:41+00:00,app_rank,isekai-zero,rank,17,18
+2026-12-24T21:14:41+00:00,app_rank,Prime Intellect,rank,22,19
+2026-12-24T21:14:41+00:00,app_rank,Perplexity AI,rank,19,20
+2026-12-24T21:14:41+00:00,app_rank,langchain,rank,25,21
+2026-12-24T21:14:41+00:00,app_rank,Orbio,rank,20,22
+2026-12-24T21:14:41+00:00,app_rank,HackerAI,rank,21,23
+2026-12-24T21:14:41+00:00,app_rank,portkey-ai,rank,23,24
+2026-12-24T21:14:41+00:00,app_entered,harbor-opencode-calibration,rank,fora,25
+2026-12-24T21:14:41+00:00,app_left,stage1-hard-holdouts-ds41-flash,rank,15,fora
+2026-12-24T21:14:41+00:00,app_left,Freebuff,rank,26,fora
