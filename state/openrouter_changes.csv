@@ -172,3 +172,21 @@ ts,type,entity,field,old,new
 2026-12-25T08:01:13+00:00,app_entered,"Hello Minds, powered by Ethoswarm",rank,fora,25
 2026-12-25T08:01:13+00:00,app_left,Freebuff,rank,24,fora
 2026-12-25T08:01:13+00:00,app_left,harbor-opencode-calibration,rank,25,fora
+2026-12-25T15:46:14+00:00,app_rank,kilo-code,rank,7,6
+2026-12-25T15:46:14+00:00,app_rank,codex,rank,8,7
+2026-12-25T15:46:14+00:00,app_rank,DeepSeek Harness,rank,10,8
+2026-12-25T15:46:14+00:00,app_rank,Strix,rank,6,9
+2026-12-25T15:46:14+00:00,app_rank,Perplexity AI,rank,13,12
+2026-12-25T15:46:14+00:00,app_rank,omp,rank,11,13
+2026-12-25T15:46:14+00:00,app_rank,openhands,rank,15,14
+2026-12-25T15:46:14+00:00,app_rank,openclaw,rank,14,15
+2026-12-25T15:46:14+00:00,app_rank,Prime Intellect,rank,17,16
+2026-12-25T15:46:14+00:00,app_rank,isekai-zero,rank,18,17
+2026-12-25T15:46:14+00:00,app_rank,nous-research-api,rank,20,18
+2026-12-25T15:46:14+00:00,app_rank,HighLevel,rank,21,20
+2026-12-25T15:46:14+00:00,app_rank,Orbio,rank,22,21
+2026-12-25T15:46:14+00:00,app_rank,"Hello Minds, powered by Ethoswarm",rank,25,22
+2026-12-25T15:46:14+00:00,app_entered,Open Design,rank,fora,23
+2026-12-25T15:46:14+00:00,app_entered,Freebuff,rank,fora,25
+2026-12-25T15:46:14+00:00,app_left,stage1-hard-ds41-airgap-canary50,rank,16,fora
+2026-12-25T15:46:14+00:00,app_left,langchain,rank,23,fora
