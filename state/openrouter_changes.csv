@@ -158,3 +158,17 @@ ts,type,entity,field,old,new
 2026-12-25T01:28:18+00:00,app_entered,Freebuff,rank,fora,24
 2026-12-25T01:28:18+00:00,app_left,Perplexity AI,rank,20,fora
 2026-12-25T01:28:18+00:00,app_left,portkey-ai,rank,24,fora
+2026-12-25T08:01:13+00:00,app_rank,codex,rank,9,8
+2026-12-25T08:01:13+00:00,app_entered,Perplexity AI,rank,fora,13
+2026-12-25T08:01:13+00:00,app_rank,openclaw,rank,13,14
+2026-12-25T08:01:13+00:00,app_rank,openhands,rank,14,15
+2026-12-25T08:01:13+00:00,app_rank,stage1-hard-ds41-airgap-canary50,rank,15,16
+2026-12-25T08:01:13+00:00,app_rank,Prime Intellect,rank,19,17
+2026-12-25T08:01:13+00:00,app_rank,isekai-zero,rank,17,18
+2026-12-25T08:01:13+00:00,app_rank,nous-research-api,rank,21,20
+2026-12-25T08:01:13+00:00,app_rank,HighLevel,rank,18,21
+2026-12-25T08:01:13+00:00,app_rank,langchain,rank,20,23
+2026-12-25T08:01:13+00:00,app_rank,HackerAI,rank,23,24
+2026-12-25T08:01:13+00:00,app_entered,"Hello Minds, powered by Ethoswarm",rank,fora,25
+2026-12-25T08:01:13+00:00,app_left,Freebuff,rank,24,fora
+2026-12-25T08:01:13+00:00,app_left,harbor-opencode-calibration,rank,25,fora
