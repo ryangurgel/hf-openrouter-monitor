@@ -190,3 +190,17 @@ ts,type,entity,field,old,new
 2026-12-25T15:46:14+00:00,app_entered,Freebuff,rank,fora,25
 2026-12-25T15:46:14+00:00,app_left,stage1-hard-ds41-airgap-canary50,rank,16,fora
 2026-12-25T15:46:14+00:00,app_left,langchain,rank,23,fora
+2026-12-25T21:13:38+00:00,app_rank,codex,rank,7,6
+2026-12-25T21:13:38+00:00,app_rank,kilo-code,rank,6,7
+2026-12-25T21:13:38+00:00,app_rank,Strix,rank,9,10
+2026-12-25T21:13:38+00:00,app_rank,Perplexity AI,rank,12,11
+2026-12-25T21:13:38+00:00,app_rank,openclaw,rank,15,14
+2026-12-25T21:13:38+00:00,app_rank,openhands,rank,14,15
+2026-12-25T21:13:38+00:00,app_rank,Orbio,rank,21,19
+2026-12-25T21:13:38+00:00,app_rank,nous-research-api,rank,18,20
+2026-12-25T21:13:38+00:00,app_rank,Open Design,rank,23,21
+2026-12-25T21:13:38+00:00,app_rank,HighLevel,rank,20,22
+2026-12-25T21:13:38+00:00,app_rank,HackerAI,rank,24,23
+2026-12-25T21:13:38+00:00,app_rank,"Hello Minds, powered by Ethoswarm",rank,22,24
+2026-12-25T21:13:38+00:00,app_entered,Celestix,rank,fora,25
+2026-12-25T21:13:38+00:00,app_left,Freebuff,rank,25,fora
