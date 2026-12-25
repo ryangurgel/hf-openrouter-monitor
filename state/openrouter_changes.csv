@@ -150,3 +150,11 @@ ts,type,entity,field,old,new
 2026-12-24T21:14:41+00:00,app_entered,harbor-opencode-calibration,rank,fora,25
 2026-12-24T21:14:41+00:00,app_left,stage1-hard-holdouts-ds41-flash,rank,15,fora
 2026-12-24T21:14:41+00:00,app_left,Freebuff,rank,26,fora
+2026-12-25T01:28:18+00:00,app_rank,codex,rank,8,9
+2026-12-25T01:28:18+00:00,app_rank,isekai-zero,rank,18,17
+2026-12-25T01:28:18+00:00,app_rank,HighLevel,rank,16,18
+2026-12-25T01:28:18+00:00,app_rank,langchain,rank,21,20
+2026-12-25T01:28:18+00:00,app_entered,nous-research-api,rank,fora,21
+2026-12-25T01:28:18+00:00,app_entered,Freebuff,rank,fora,24
+2026-12-25T01:28:18+00:00,app_left,Perplexity AI,rank,20,fora
+2026-12-25T01:28:18+00:00,app_left,portkey-ai,rank,24,fora
