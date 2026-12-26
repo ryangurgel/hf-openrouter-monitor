@@ -10394,3 +10394,16 @@ ts,type,model,provider,field,old,new
 2026-12-25T21:13:38+00:00,price,zai-org/GLM-5.3-Flash,baseten,output,0.385,0.65
 2026-12-25T21:13:38+00:00,price,zai-org/GLM-5.3-Flash,baseten,input_cache_read,0.0231,0.039
 2026-12-25T21:13:38+00:00,removed,XiaomiMiMo/MiMo-V2.6-Flash-RL,deepinfra,-,presente,ausente
+2026-12-26T01:20:48+00:00,price,deepseek-ai/DeepSeek-V4.1-Flash-1017,baseten,input,0.231,0.39
+2026-12-26T01:20:48+00:00,price,deepseek-ai/DeepSeek-V4.1-Flash-1017,baseten,output,0.924,1.56
+2026-12-26T01:20:48+00:00,price,deepseek-ai/DeepSeek-V4.1-Flash-1017,baseten,input_cache_read,0.0054,0.0091
+2026-12-26T01:20:48+00:00,price,openai/gpt-oss-120b,baseten,input,0.13,0.077
+2026-12-26T01:20:48+00:00,price,openai/gpt-oss-120b,baseten,output,0.65,0.385
+2026-12-26T01:20:48+00:00,price,openai/gpt-oss-120b,baseten,input_cache_read,0.13,0.077
+2026-12-26T01:20:48+00:00,price,zai-org/GLM-5.3-Flash,baseten,input,0.195,0.1155
+2026-12-26T01:20:48+00:00,price,zai-org/GLM-5.3-Flash,baseten,output,0.65,0.385
+2026-12-26T01:20:48+00:00,price,zai-org/GLM-5.3-Flash,baseten,input_cache_read,0.039,0.0231
+2026-12-26T01:20:48+00:00,added,XiaomiMiMo/MiMo-V2.6-Flash-RL,deepinfra,-,ausente,"in=0.14,out=0.28"
+2026-12-26T01:20:48+00:00,removed,thinkingmachines/Inkling-2-Small,fireworks-ai,-,presente,ausente
+2026-12-26T01:20:48+00:00,removed,reflection/Beam-1.0-501B-A23B,together,-,presente,ausente
+2026-12-26T01:20:48+00:00,removed,XiaomiMiMo/MiMo-V2.6-Flash-MOPD,featherless-ai,-,presente,ausente
