@@ -10464,3 +10464,9 @@ ts,type,model,provider,field,old,new
 2026-12-26T19:04:20+00:00,added,CohereLabs/c4ai-command-r-08-2024,cohere,-,ausente,"in=0.15,out=0.6"
 2026-12-26T19:04:20+00:00,removed,XiaomiMiMo/MiMo-V2.6-Flash-RL,deepinfra,-,presente,ausente
 2026-12-26T19:04:20+00:00,removed,deepseek-ai/DeepSeek-V3.2,deepinfra,-,presente,ausente
+2026-12-26T22:49:31+00:00,price,zai-org/GLM-5.3-Flash,fireworks-ai,input,0.1125,0.075
+2026-12-26T22:49:31+00:00,price,zai-org/GLM-5.3-Flash,fireworks-ai,output,0.375,0.25
+2026-12-26T22:49:31+00:00,price,zai-org/GLM-5.3-Flash,fireworks-ai,input_cache_read,0.0225,0.015
+2026-12-26T22:49:31+00:00,added,XiaomiMiMo/MiMo-V2.6-Flash-RL,deepinfra,-,ausente,"in=0.14,out=0.28"
+2026-12-26T22:49:31+00:00,added,deepseek-ai/DeepSeek-V3.2,deepinfra,-,ausente,"in=0.26,out=0.38"
+2026-12-26T22:49:31+00:00,removed,CohereLabs/c4ai-command-r-08-2024,cohere,-,presente,ausente

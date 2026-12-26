@@ -235,3 +235,15 @@ ts,type,entity,field,old,new
 2026-12-26T19:04:20+00:00,app_rank,Open Design,rank,21,19
 2026-12-26T19:04:20+00:00,app_rank,HighLevel,rank,23,21
 2026-12-26T19:04:20+00:00,app_rank,Celestix,rank,18,22
+2026-12-26T22:49:31+00:00,app_rank,kilo-code,rank,7,6
+2026-12-26T22:49:31+00:00,app_rank,codex,rank,6,7
+2026-12-26T22:49:31+00:00,app_rank,DeepSeek Harness,rank,9,10
+2026-12-26T22:49:31+00:00,app_rank,Vecna Sidequery,rank,17,16
+2026-12-26T22:49:31+00:00,app_rank,HighLevel,rank,21,17
+2026-12-26T22:49:31+00:00,app_rank,Open Design,rank,19,18
+2026-12-26T22:49:31+00:00,app_rank,Prime Intellect,rank,18,19
+2026-12-26T22:49:31+00:00,app_rank,Perplexity AI,rank,16,21
+2026-12-26T22:49:31+00:00,app_rank,HackerAI,rank,24,23
+2026-12-26T22:49:31+00:00,app_rank,Celestix,rank,22,24
+2026-12-26T22:49:31+00:00,app_entered,harbor-opencode-calibration,rank,fora,25
+2026-12-26T22:49:31+00:00,app_left,"Hello Minds, powered by Ethoswarm",rank,25,fora
