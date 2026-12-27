@@ -266,3 +266,14 @@ ts,type,entity,field,old,new
 2026-12-27T09:19:02+00:00,app_entered,Sekai Agent,rank,fora,25
 2026-12-27T09:19:02+00:00,app_rank,Celestix,rank,25,26
 2026-12-27T09:19:02+00:00,app_left,harbor-opencode-calibration,rank,26,fora
+2026-12-27T16:30:26+00:00,app_rank,Strix,rank,11,10
+2026-12-27T16:30:26+00:00,app_rank,DeepSeek Harness,rank,10,11
+2026-12-27T16:30:26+00:00,app_rank,openhands,rank,17,16
+2026-12-27T16:30:26+00:00,app_rank,Orbio,rank,18,17
+2026-12-27T16:30:26+00:00,app_rank,Prime Intellect,rank,20,19
+2026-12-27T16:30:26+00:00,app_rank,Open Design,rank,19,20
+2026-12-27T16:30:26+00:00,app_rank,"Hello Minds, powered by Ethoswarm",rank,23,22
+2026-12-27T16:30:26+00:00,app_rank,Sekai Agent,rank,25,23
+2026-12-27T16:30:26+00:00,app_rank,Celestix,rank,26,25
+2026-12-27T16:30:26+00:00,app_entered,Freebuff,rank,fora,27
+2026-12-27T16:30:26+00:00,app_left,Vecna Sidequery,rank,24,fora
