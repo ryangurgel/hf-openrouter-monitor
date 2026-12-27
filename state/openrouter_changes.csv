@@ -247,3 +247,10 @@ ts,type,entity,field,old,new
 2026-12-26T22:49:31+00:00,app_rank,Celestix,rank,22,24
 2026-12-26T22:49:31+00:00,app_entered,harbor-opencode-calibration,rank,fora,25
 2026-12-26T22:49:31+00:00,app_left,"Hello Minds, powered by Ethoswarm",rank,25,fora
+2026-12-27T02:24:08+00:00,app_rank,Orbio,rank,20,19
+2026-12-27T02:24:08+00:00,app_rank,Prime Intellect,rank,19,20
+2026-12-27T02:24:08+00:00,app_rank,HackerAI,rank,23,22
+2026-12-27T02:24:08+00:00,app_entered,"Hello Minds, powered by Ethoswarm",rank,fora,24
+2026-12-27T02:24:08+00:00,app_rank,Celestix,rank,24,25
+2026-12-27T02:24:08+00:00,app_rank,harbor-opencode-calibration,rank,25,26
+2026-12-27T02:24:08+00:00,app_left,Perplexity AI,rank,21,fora

@@ -10470,3 +10470,16 @@ ts,type,model,provider,field,old,new
 2026-12-26T22:49:31+00:00,added,XiaomiMiMo/MiMo-V2.6-Flash-RL,deepinfra,-,ausente,"in=0.14,out=0.28"
 2026-12-26T22:49:31+00:00,added,deepseek-ai/DeepSeek-V3.2,deepinfra,-,ausente,"in=0.26,out=0.38"
 2026-12-26T22:49:31+00:00,removed,CohereLabs/c4ai-command-r-08-2024,cohere,-,presente,ausente
+2026-12-27T02:24:08+00:00,price,deepseek-ai/DeepSeek-V4.1-Flash-1214,cloudflare,input,0.075,0.125
+2026-12-27T02:24:08+00:00,price,deepseek-ai/DeepSeek-V4.1-Flash-1214,cloudflare,output,0.3,0.2
+2026-12-27T02:24:08+00:00,price,deepseek-ai/DeepSeek-V4.1-Flash-1017,baseten,input,0.39,0.231
+2026-12-27T02:24:08+00:00,price,deepseek-ai/DeepSeek-V4.1-Flash-1017,baseten,output,1.56,0.924
+2026-12-27T02:24:08+00:00,price,deepseek-ai/DeepSeek-V4.1-Flash-1017,baseten,input_cache_read,0.0091,0.0054
+2026-12-27T02:24:08+00:00,price,openai/gpt-oss-120b,baseten,input,0.077,0.13
+2026-12-27T02:24:08+00:00,price,openai/gpt-oss-120b,baseten,output,0.385,0.65
+2026-12-27T02:24:08+00:00,price,openai/gpt-oss-120b,baseten,input_cache_read,0.077,0.13
+2026-12-27T02:24:08+00:00,price,zai-org/GLM-5.3-Flash,baseten,input,0.195,0.1155
+2026-12-27T02:24:08+00:00,price,zai-org/GLM-5.3-Flash,baseten,output,0.65,0.385
+2026-12-27T02:24:08+00:00,price,zai-org/GLM-5.3-Flash,baseten,input_cache_read,0.039,0.0231
+2026-12-27T02:24:08+00:00,removed,openai/gpt-oss-20b,coreweave,-,presente,ausente
+2026-12-27T02:24:08+00:00,removed,Qwen/Qwen3.8-2.4T-A95B,fireworks-ai,-,presente,ausente
