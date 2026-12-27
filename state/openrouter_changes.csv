@@ -277,3 +277,11 @@ ts,type,entity,field,old,new
 2026-12-27T16:30:26+00:00,app_rank,Celestix,rank,26,25
 2026-12-27T16:30:26+00:00,app_entered,Freebuff,rank,fora,27
 2026-12-27T16:30:26+00:00,app_left,Vecna Sidequery,rank,24,fora
+2026-12-27T21:05:58+00:00,app_rank,pi,rank,4,3
+2026-12-27T21:05:58+00:00,app_rank,claude-code,rank,3,4
+2026-12-27T21:05:58+00:00,app_rank,codex,rank,7,8
+2026-12-27T21:05:58+00:00,app_rank,Open Design,rank,20,19
+2026-12-27T21:05:58+00:00,app_rank,Prime Intellect,rank,19,20
+2026-12-27T21:05:58+00:00,app_rank,Freebuff,rank,27,24
+2026-12-27T21:05:58+00:00,app_entered,Vector Image Analyzer,rank,fora,26
+2026-12-27T21:05:58+00:00,app_left,Celestix,rank,25,fora
