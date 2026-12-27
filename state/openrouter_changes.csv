@@ -254,3 +254,15 @@ ts,type,entity,field,old,new
 2026-12-27T02:24:08+00:00,app_rank,Celestix,rank,24,25
 2026-12-27T02:24:08+00:00,app_rank,harbor-opencode-calibration,rank,25,26
 2026-12-27T02:24:08+00:00,app_left,Perplexity AI,rank,21,fora
+2026-12-27T09:19:02+00:00,app_rank,claude-code,rank,4,3
+2026-12-27T09:19:02+00:00,app_rank,pi,rank,3,4
+2026-12-27T09:19:02+00:00,app_rank,HighLevel,rank,17,15
+2026-12-27T09:19:02+00:00,app_rank,openhands,rank,15,17
+2026-12-27T09:19:02+00:00,app_rank,Orbio,rank,19,18
+2026-12-27T09:19:02+00:00,app_rank,Open Design,rank,18,19
+2026-12-27T09:19:02+00:00,app_rank,HackerAI,rank,22,21
+2026-12-27T09:19:02+00:00,app_rank,"Hello Minds, powered by Ethoswarm",rank,24,23
+2026-12-27T09:19:02+00:00,app_rank,Vecna Sidequery,rank,16,24
+2026-12-27T09:19:02+00:00,app_entered,Sekai Agent,rank,fora,25
+2026-12-27T09:19:02+00:00,app_rank,Celestix,rank,25,26
+2026-12-27T09:19:02+00:00,app_left,harbor-opencode-calibration,rank,26,fora
