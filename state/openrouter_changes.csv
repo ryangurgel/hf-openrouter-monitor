@@ -293,3 +293,14 @@ ts,type,entity,field,old,new
 2026-12-28T01:14:20+00:00,app_rank,Prime Intellect,rank,20,23
 2026-12-28T01:14:20+00:00,app_rank,Vector Image Analyzer,rank,26,24
 2026-12-28T01:14:20+00:00,app_rank,Freebuff,rank,24,25
+2026-12-28T08:20:42+00:00,app_rank,pi,rank,4,3
+2026-12-28T08:20:42+00:00,app_rank,claude-code,rank,3,4
+2026-12-28T08:20:42+00:00,app_rank,Strix,rank,10,8
+2026-12-28T08:20:42+00:00,app_rank,codex,rank,8,9
+2026-12-28T08:20:42+00:00,app_rank,Orbio,rank,17,18
+2026-12-28T08:20:42+00:00,app_rank,Sekai Agent,rank,22,21
+2026-12-28T08:20:42+00:00,app_rank,"Hello Minds, powered by Ethoswarm",rank,21,22
+2026-12-28T08:20:42+00:00,app_rank,Vector Image Analyzer,rank,24,23
+2026-12-28T08:20:42+00:00,app_rank,Freebuff,rank,25,24
+2026-12-28T08:20:42+00:00,app_entered,nous-research-api,rank,fora,26
+2026-12-28T08:20:42+00:00,app_left,Prime Intellect,rank,23,fora
