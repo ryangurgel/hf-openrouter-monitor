@@ -285,3 +285,11 @@ ts,type,entity,field,old,new
 2026-12-27T21:05:58+00:00,app_rank,Freebuff,rank,27,24
 2026-12-27T21:05:58+00:00,app_entered,Vector Image Analyzer,rank,fora,26
 2026-12-27T21:05:58+00:00,app_left,Celestix,rank,25,fora
+2026-12-28T01:14:20+00:00,app_rank,claude-code,rank,4,3
+2026-12-28T01:14:20+00:00,app_rank,pi,rank,3,4
+2026-12-28T01:14:20+00:00,app_rank,HackerAI,rank,21,20
+2026-12-28T01:14:20+00:00,app_rank,"Hello Minds, powered by Ethoswarm",rank,22,21
+2026-12-28T01:14:20+00:00,app_rank,Sekai Agent,rank,23,22
+2026-12-28T01:14:20+00:00,app_rank,Prime Intellect,rank,20,23
+2026-12-28T01:14:20+00:00,app_rank,Vector Image Analyzer,rank,26,24
+2026-12-28T01:14:20+00:00,app_rank,Freebuff,rank,24,25
