@@ -327,3 +327,9 @@ ts,type,entity,field,old,new
 2026-12-29T02:34:57+00:00,app_rank,Freebuff,rank,24,26
 2026-12-29T02:34:57+00:00,app_rank,nous-research-api,rank,25,28
 2026-12-29T02:34:57+00:00,app_left,Cursor,rank,28,fora
+2026-12-29T10:04:49+00:00,app_rank,openhands,rank,21,20
+2026-12-29T10:04:49+00:00,app_rank,Sekai Agent,rank,20,21
+2026-12-29T10:04:49+00:00,app_rank,portkey-ai,rank,24,22
+2026-12-29T10:04:49+00:00,app_entered,Perplexity AI,rank,fora,23
+2026-12-29T10:04:49+00:00,app_rank,"Hello Minds, powered by Ethoswarm",rank,22,24
+2026-12-29T10:04:49+00:00,app_left,Open Design,rank,25,fora
