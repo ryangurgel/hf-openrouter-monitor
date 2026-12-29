@@ -312,3 +312,18 @@ ts,type,entity,field,old,new
 2026-12-28T19:22:24+00:00,app_rank,nous-research-api,rank,26,25
 2026-12-28T19:22:24+00:00,app_entered,Cursor,rank,fora,28
 2026-12-28T19:22:24+00:00,app_left,Vector Image Analyzer,rank,23,fora
+2026-12-29T02:34:57+00:00,app_rank,hermes-agent,rank,5,4
+2026-12-29T02:34:57+00:00,app_rank,claude-code,rank,4,5
+2026-12-29T02:34:57+00:00,app_rank,codex,rank,9,10
+2026-12-29T02:34:57+00:00,app_rank,HighLevel,rank,15,14
+2026-12-29T02:34:57+00:00,app_rank,isekai-zero,rank,14,15
+2026-12-29T02:34:57+00:00,app_rank,HackerAI,rank,18,17
+2026-12-29T02:34:57+00:00,app_rank,Orbio,rank,17,18
+2026-12-29T02:34:57+00:00,app_rank,Sekai Agent,rank,21,20
+2026-12-29T02:34:57+00:00,app_rank,openhands,rank,20,21
+2026-12-29T02:34:57+00:00,app_rank,"Hello Minds, powered by Ethoswarm",rank,23,22
+2026-12-29T02:34:57+00:00,app_entered,portkey-ai,rank,fora,24
+2026-12-29T02:34:57+00:00,app_rank,Open Design,rank,19,25
+2026-12-29T02:34:57+00:00,app_rank,Freebuff,rank,24,26
+2026-12-29T02:34:57+00:00,app_rank,nous-research-api,rank,25,28
+2026-12-29T02:34:57+00:00,app_left,Cursor,rank,28,fora
