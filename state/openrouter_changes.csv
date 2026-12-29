@@ -345,3 +345,16 @@ ts,type,entity,field,old,new
 2026-12-29T18:06:00+00:00,app_rank,"Hello Minds, powered by Ethoswarm",rank,24,25
 2026-12-29T18:06:00+00:00,app_entered,Prime Intellect,rank,fora,27
 2026-12-29T18:06:00+00:00,app_left,nous-research-api,rank,28,fora
+2026-12-29T23:43:26+00:00,app_rank,hermes-agent,rank,5,4
+2026-12-29T23:43:26+00:00,app_rank,claude-code,rank,4,5
+2026-12-29T23:43:26+00:00,app_rank,codex,rank,10,8
+2026-12-29T23:43:26+00:00,app_rank,Strix,rank,8,10
+2026-12-29T23:43:26+00:00,app_rank,isekai-zero,rank,15,16
+2026-12-29T23:43:26+00:00,app_rank,HackerAI,rank,19,18
+2026-12-29T23:43:26+00:00,app_rank,Orbio,rank,20,19
+2026-12-29T23:43:26+00:00,app_rank,Sekai Agent,rank,22,21
+2026-12-29T23:43:26+00:00,app_rank,"Hello Minds, powered by Ethoswarm",rank,25,23
+2026-12-29T23:43:26+00:00,app_rank,Perplexity AI,rank,18,24
+2026-12-29T23:43:26+00:00,app_rank,portkey-ai,rank,23,26
+2026-12-29T23:43:26+00:00,app_rank,Freebuff,rank,26,27
+2026-12-29T23:43:26+00:00,app_rank,Prime Intellect,rank,27,28
