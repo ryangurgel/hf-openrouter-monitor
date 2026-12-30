@@ -358,3 +358,11 @@ ts,type,entity,field,old,new
 2026-12-29T23:43:26+00:00,app_rank,portkey-ai,rank,23,26
 2026-12-29T23:43:26+00:00,app_rank,Freebuff,rank,26,27
 2026-12-29T23:43:26+00:00,app_rank,Prime Intellect,rank,27,28
+2026-12-30T03:48:24+00:00,app_rank,hermes-agent,rank,4,3
+2026-12-30T03:48:24+00:00,app_rank,pi,rank,3,4
+2026-12-30T03:48:24+00:00,app_rank,portkey-ai,rank,26,18
+2026-12-30T03:48:24+00:00,app_rank,HackerAI,rank,18,19
+2026-12-30T03:48:24+00:00,app_rank,Orbio,rank,19,20
+2026-12-30T03:48:24+00:00,app_rank,Sekai Agent,rank,21,22
+2026-12-30T03:48:24+00:00,app_rank,"Hello Minds, powered by Ethoswarm",rank,23,24
+2026-12-30T03:48:24+00:00,app_rank,Perplexity AI,rank,24,26
