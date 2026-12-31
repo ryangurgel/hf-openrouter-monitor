@@ -10826,3 +10826,17 @@ ts,type,model,provider,field,old,new
 2026-12-30T23:07:13+00:00,added,XiaomiMiMo/MiMo-V2.6-Flash-RL,deepinfra,-,ausente,"in=0.14,out=0.28"
 2026-12-30T23:07:13+00:00,added,deepseek-ai/DeepSeek-V3,deepinfra,-,ausente,"in=0.32,out=0.89"
 2026-12-30T23:07:13+00:00,removed,Qwen/Qwen3.5-9B,together,-,presente,ausente
+2026-12-31T00:11:34+00:00,added,deepseek-ai/DeepSeek-V4.1-Flash-1214,perplexity,-,ausente,"in=0.105,out=0.42"
+2026-12-31T00:11:34+00:00,price,Qwen/Qwen3.8-27B,primeintellect,input,0.104,0.147
+2026-12-31T00:11:34+00:00,price,Qwen/Qwen3.8-27B,primeintellect,output,0.953,1.351
+2026-12-31T00:11:34+00:00,price,Qwen/Qwen3.8-27B,primeintellect,input_cache_read,0.022,0.031
+2026-12-31T00:11:34+00:00,price,deepseek-ai/DeepSeek-V4.1-Flash,parasail,input,0.45,0.3
+2026-12-31T00:11:34+00:00,price,deepseek-ai/DeepSeek-V4.1-Flash,parasail,output,1.8,1.2
+2026-12-31T00:11:34+00:00,price,deepseek-ai/DeepSeek-V4.1-Flash,parasail,input_cache_read,0.009,0.006
+2026-12-31T00:11:34+00:00,price,deepseek-ai/DeepSeek-V4.1-Flash,primeintellect,input,0.122,0.131
+2026-12-31T00:11:34+00:00,price,deepseek-ai/DeepSeek-V4.1-Flash,primeintellect,output,0.488,0.523
+2026-12-31T00:11:34+00:00,price,deepseek-ai/DeepSeek-V4.1-Flash,primeintellect,input_cache_read,0.002,0.003
+2026-12-31T00:11:34+00:00,price,nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,fireworks-ai,input,0.6,0.3
+2026-12-31T00:11:34+00:00,price,nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,fireworks-ai,output,2.4,1.2
+2026-12-31T00:11:34+00:00,price,nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,fireworks-ai,input_cache_read,0.12,0.06
+2026-12-31T00:11:34+00:00,removed,CohereLabs/c4ai-command-r-08-2024,cohere,-,presente,ausente

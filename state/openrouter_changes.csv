@@ -388,3 +388,8 @@ ts,type,entity,field,old,new
 2026-12-30T23:07:13+00:00,app_rank,Sekai Agent,rank,22,21
 2026-12-30T23:07:13+00:00,app_rank,Orbio,rank,20,24
 2026-12-30T23:07:13+00:00,app_rank,"Hello Minds, powered by Ethoswarm",rank,25,26
+2026-12-31T00:11:34+00:00,app_rank,claude-code,rank,4,3
+2026-12-31T00:11:34+00:00,app_rank,pi,rank,3,4
+2026-12-31T00:11:34+00:00,app_rank,portkey-ai,rank,13,12
+2026-12-31T00:11:34+00:00,app_rank,omp,rank,12,13
+2026-12-31T00:11:34+00:00,app_rank,Prime Intellect,rank,29,28
