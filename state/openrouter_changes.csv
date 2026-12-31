@@ -393,3 +393,9 @@ ts,type,entity,field,old,new
 2026-12-31T00:11:34+00:00,app_rank,portkey-ai,rank,13,12
 2026-12-31T00:11:34+00:00,app_rank,omp,rank,12,13
 2026-12-31T00:11:34+00:00,app_rank,Prime Intellect,rank,29,28
+2026-12-31T06:41:28+00:00,app_rank,portkey-ai,rank,12,11
+2026-12-31T06:41:28+00:00,app_rank,DeepSeek Harness,rank,11,12
+2026-12-31T06:41:28+00:00,app_rank,"Hello Minds, powered by Ethoswarm",rank,26,24
+2026-12-31T06:41:28+00:00,app_rank,Orbio,rank,24,26
+2026-12-31T06:41:28+00:00,app_entered,descript,rank,fora,29
+2026-12-31T06:41:28+00:00,app_left,Prime Intellect,rank,28,fora
