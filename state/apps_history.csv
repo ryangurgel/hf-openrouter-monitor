@@ -8399,3 +8399,63 @@ ts,period,rank,app_id,slug,title,total_tokens,total_requests,categories,origin_u
 2026-12-31T21:18:54+00:00,month,26,2938662,nous-research-api,Nous Research API,1772219329825,29957809,general-chat,https://api.nousresearch.com/
 2026-12-31T21:18:54+00:00,month,27,2308106,descript,Descript,1765727761006,25495663,video-gen,https://descript.com/
 2026-12-31T21:18:54+00:00,month,28,2524738,langchain,LangChain,1668900073902,56613749,agent-framework,https://docs.langchain.com/
+2027-01-01T02:03:20+00:00,day,3,2853275,pi,pi,1749622481181,16103464,cli-agent,https://pi.dev/
+2027-01-01T02:03:20+00:00,day,4,2627404,claude-code,Claude Code,1673630387343,11686987,cli-agent,https://claude.ai/code
+2027-01-01T02:03:20+00:00,day,5,3067167,hermes-agent,Hermes Agent,2050174500414,17823455,personal-agent|cli-agent,https://hermes-agent.nousresearch.com/
+2027-01-01T02:03:20+00:00,day,6,2262242,kilo-code,Kilo Code,763574049338,8287209,cli-agent|ide-extension,https://kilocode.ai/
+2027-01-01T02:03:20+00:00,day,9,2668297,codex,Codex,550038454431,7167181,cli-agent,https://openai.com/codex/
+2027-01-01T02:03:20+00:00,day,10,3003505,,Strix,486736650871,3862812,cli-agent|security|agent-framework,https://strix.ai/
+2027-01-01T02:03:20+00:00,day,11,4706207,,DeepSeek Harness,447708627117,2098916,cli-agent,https://github.com/deepseek-ai/deepseek-harness
+2027-01-01T02:03:20+00:00,day,12,3682314,,omp,344532375258,3264916,cli-agent,https://omp.sh/
+2027-01-01T02:03:20+00:00,day,13,169295,portkey-ai,Portkey AI,341153283025,16749324,programming-app,https://portkey.ai/
+2027-01-01T02:03:20+00:00,day,14,2725608,openclaw,OpenClaw,243334455959,2520521,personal-agent|cli-agent,https://openclaw.ai/
+2027-01-01T02:03:20+00:00,day,16,4580044,,HighLevel,162043379726,1882333,,https://www.gohighlevel.com/
+2027-01-01T02:03:20+00:00,day,17,2699842,isekai-zero,ISEKAI ZERO,145706781162,1649719,game,https://www.isekai.world/
+2027-01-01T02:03:20+00:00,day,18,189563,openhands,OpenHands,133528653757,1063138,cli-agent,https://docs.all-hands.dev/
+2027-01-01T02:03:20+00:00,day,19,3660852,,Sekai Agent,97916759619,19383840,,https://local.sekai_agent/
+2027-01-01T02:03:20+00:00,day,20,171054,,HackerAI,93062011204,646167,security,https://hackerai.co/
+2027-01-01T02:03:20+00:00,day,21,5189122,,ARTEX,85693065387,716222,,https://artex.local/
+2027-01-01T02:03:20+00:00,day,22,4132065,,"Hello Minds, powered by Ethoswarm",82609140195,422720,roleplay|personal-agent|creative-writing,https://www.hellominds.ai/
+2027-01-01T02:03:20+00:00,day,23,5951060,,Catalog Insights,80414796353,8744231,,https://catalog-insights.app/
+2027-01-01T02:03:20+00:00,day,28,2308106,descript,Descript,47491036211,607745,video-gen,https://descript.com/
+2027-01-01T02:03:20+00:00,day,29,2938662,nous-research-api,Nous Research API,45006120731,879910,general-chat,https://api.nousresearch.com/
+2027-01-01T02:03:20+00:00,week,3,2853275,pi,pi,11963296663715,114010342,cli-agent,https://pi.dev/
+2027-01-01T02:03:20+00:00,week,4,2627404,claude-code,Claude Code,11672466111960,75917788,cli-agent,https://claude.ai/code
+2027-01-01T02:03:20+00:00,week,5,3067167,hermes-agent,Hermes Agent,14416712873120,126314752,personal-agent|cli-agent,https://hermes-agent.nousresearch.com/
+2027-01-01T02:03:20+00:00,week,6,2262242,kilo-code,Kilo Code,5406329377467,59555327,cli-agent|ide-extension,https://kilocode.ai/
+2027-01-01T02:03:20+00:00,week,7,2668297,codex,Codex,4496480755182,57949495,cli-agent,https://openai.com/codex/
+2027-01-01T02:03:20+00:00,week,10,3003505,,Strix,3655478801296,28756249,cli-agent|security|agent-framework,https://strix.ai/
+2027-01-01T02:03:20+00:00,week,11,4706207,,DeepSeek Harness,3212939121690,15578030,cli-agent,https://github.com/deepseek-ai/deepseek-harness
+2027-01-01T02:03:20+00:00,week,12,3682314,,omp,2376084710507,22909802,cli-agent,https://omp.sh/
+2027-01-01T02:03:20+00:00,week,13,2725608,openclaw,OpenClaw,1838085627639,19434833,personal-agent|cli-agent,https://openclaw.ai/
+2027-01-01T02:03:20+00:00,week,14,169295,portkey-ai,Portkey AI,1080987273604,94929162,programming-app,https://portkey.ai/
+2027-01-01T02:03:20+00:00,week,15,4580044,,HighLevel,1049468131591,12188837,,https://www.gohighlevel.com/
+2027-01-01T02:03:20+00:00,week,16,2699842,isekai-zero,ISEKAI ZERO,1043355542043,11881599,game,https://www.isekai.world/
+2027-01-01T02:03:20+00:00,week,18,189563,openhands,OpenHands,914483797958,7251640,cli-agent,https://docs.all-hands.dev/
+2027-01-01T02:03:20+00:00,week,19,171054,,HackerAI,663127382558,5001231,security,https://hackerai.co/
+2027-01-01T02:03:20+00:00,week,20,2377136,,Perplexity AI,654950704920,4982373,research,https://perplexity.ai/
+2027-01-01T02:03:20+00:00,week,21,4927060,,Orbio,611420669891,1331119,,https://orbio.so/
+2027-01-01T02:03:20+00:00,week,22,3660852,,Sekai Agent,577333909380,127662248,,https://local.sekai_agent/
+2027-01-01T02:03:20+00:00,week,23,4132065,,"Hello Minds, powered by Ethoswarm",558676331855,3127508,roleplay|personal-agent|creative-writing,https://www.hellominds.ai/
+2027-01-01T02:03:20+00:00,week,25,5638764,,Prime Intellect,480792768387,6109084,,https://app.primeintellect.ai/
+2027-01-01T02:03:20+00:00,week,27,4137556,,Freebuff,422899333725,5896675,cli-agent,https://freebuff.com/
+2027-01-01T02:03:20+00:00,month,3,2627404,claude-code,Claude Code,64889384032117,489617649,cli-agent,https://claude.ai/code
+2027-01-01T02:03:20+00:00,month,4,2853275,pi,pi,48501619521616,471899249,cli-agent,https://pi.dev/
+2027-01-01T02:03:20+00:00,month,5,3067167,hermes-agent,Hermes Agent,58083810738353,521464016,personal-agent|cli-agent,https://hermes-agent.nousresearch.com/
+2027-01-01T02:03:20+00:00,month,6,2262242,kilo-code,Kilo Code,28578732412875,295184626,cli-agent|ide-extension,https://kilocode.ai/
+2027-01-01T02:03:20+00:00,month,7,2668297,codex,Codex,17084127508971,210360390,cli-agent,https://openai.com/codex/
+2027-01-01T02:03:20+00:00,month,8,3003505,,Strix,16708334856015,155003940,cli-agent|security|agent-framework,https://strix.ai/
+2027-01-01T02:03:20+00:00,month,10,4706207,,DeepSeek Harness,12897131278145,74264952,cli-agent,https://github.com/deepseek-ai/deepseek-harness
+2027-01-01T02:03:20+00:00,month,11,3682314,,omp,11400037253666,109645577,cli-agent,https://omp.sh/
+2027-01-01T02:03:20+00:00,month,13,2725608,openclaw,OpenClaw,7592572801435,80183455,personal-agent|cli-agent,https://openclaw.ai/
+2027-01-01T02:03:20+00:00,month,14,189563,openhands,OpenHands,5141228909825,45268921,cli-agent,https://docs.all-hands.dev/
+2027-01-01T02:03:20+00:00,month,15,169295,portkey-ai,Portkey AI,5136426072105,605597692,programming-app,https://portkey.ai/
+2027-01-01T02:03:20+00:00,month,16,2699842,isekai-zero,ISEKAI ZERO,4070466427095,49644475,game,https://www.isekai.world/
+2027-01-01T02:03:20+00:00,month,17,4580044,,HighLevel,3622446487629,47078766,,https://www.gohighlevel.com/
+2027-01-01T02:03:20+00:00,month,22,4132065,,"Hello Minds, powered by Ethoswarm",2356174853889,13254388,roleplay|personal-agent|creative-writing,https://www.hellominds.ai/
+2027-01-01T02:03:20+00:00,month,23,171054,,HackerAI,2127397556834,17402042,security,https://hackerai.co/
+2027-01-01T02:03:20+00:00,month,24,4137556,,Freebuff,1970137561775,27748356,cli-agent,https://freebuff.com/
+2027-01-01T02:03:20+00:00,month,25,4927060,,Orbio,1780960537642,5668962,,https://orbio.so/
+2027-01-01T02:03:20+00:00,month,26,2938662,nous-research-api,Nous Research API,1753611253434,29482937,general-chat,https://api.nousresearch.com/
+2027-01-01T02:03:20+00:00,month,27,2308106,descript,Descript,1701567292392,24505204,video-gen,https://descript.com/
+2027-01-01T02:03:20+00:00,month,28,2524738,langchain,LangChain,1627328423658,54888288,agent-framework,https://docs.langchain.com/

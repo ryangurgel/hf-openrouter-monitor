@@ -421,3 +421,9 @@ ts,type,entity,field,old,new
 2026-12-31T21:18:54+00:00,app_entered,nous-research-api,rank,fora,29
 2026-12-31T21:18:54+00:00,app_left,ZCode,rank,21,fora
 2026-12-31T21:18:54+00:00,app_left,Freebuff,rank,26,fora
+2027-01-01T02:03:20+00:00,app_rank,codex,rank,8,9
+2027-01-01T02:03:20+00:00,app_rank,Sekai Agent,rank,20,19
+2027-01-01T02:03:20+00:00,app_rank,HackerAI,rank,19,20
+2027-01-01T02:03:20+00:00,app_rank,ARTEX,rank,24,21
+2027-01-01T02:03:20+00:00,app_rank,"Hello Minds, powered by Ethoswarm",rank,21,22
+2027-01-01T02:03:20+00:00,app_rank,Catalog Insights,rank,26,23
