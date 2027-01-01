@@ -452,3 +452,14 @@ ts,type,entity,field,old,new
 2027-01-01T18:02:21+00:00,app_entered,Orbio,rank,fora,28
 2027-01-01T18:02:21+00:00,app_rank,nous-research-api,rank,28,30
 2027-01-01T18:02:21+00:00,app_left,descript,rank,29,fora
+2027-01-01T23:45:20+00:00,app_rank,kilo-code,rank,6,7
+2027-01-01T23:45:20+00:00,app_rank,DeepSeek Harness,rank,10,9
+2027-01-01T23:45:20+00:00,app_rank,Strix,rank,9,10
+2027-01-01T23:45:20+00:00,app_rank,portkey-ai,rank,12,11
+2027-01-01T23:45:20+00:00,app_rank,codex,rank,11,12
+2027-01-01T23:45:20+00:00,app_rank,Catalog Insights,rank,16,15
+2027-01-01T23:45:20+00:00,app_rank,isekai-zero,rank,15,16
+2027-01-01T23:45:20+00:00,app_rank,ARTEX,rank,20,19
+2027-01-01T23:45:20+00:00,app_rank,HackerAI,rank,22,20
+2027-01-01T23:45:20+00:00,app_entered,Freebuff,rank,fora,29
+2027-01-01T23:45:20+00:00,app_left,nous-research-api,rank,30,fora
