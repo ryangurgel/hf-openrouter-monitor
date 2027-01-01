@@ -427,3 +427,14 @@ ts,type,entity,field,old,new
 2027-01-01T02:03:20+00:00,app_rank,ARTEX,rank,24,21
 2027-01-01T02:03:20+00:00,app_rank,"Hello Minds, powered by Ethoswarm",rank,21,22
 2027-01-01T02:03:20+00:00,app_rank,Catalog Insights,rank,26,23
+2027-01-01T09:51:55+00:00,app_rank,kilo-code,rank,6,7
+2027-01-01T09:51:55+00:00,app_rank,Strix,rank,10,9
+2027-01-01T09:51:55+00:00,app_rank,codex,rank,9,10
+2027-01-01T09:51:55+00:00,app_rank,portkey-ai,rank,13,12
+2027-01-01T09:51:55+00:00,app_rank,omp,rank,12,13
+2027-01-01T09:51:55+00:00,app_rank,Catalog Insights,rank,23,19
+2027-01-01T09:51:55+00:00,app_rank,Sekai Agent,rank,19,20
+2027-01-01T09:51:55+00:00,app_rank,HackerAI,rank,20,22
+2027-01-01T09:51:55+00:00,app_rank,"Hello Minds, powered by Ethoswarm",rank,22,23
+2027-01-01T09:51:55+00:00,app_rank,nous-research-api,rank,29,28
+2027-01-01T09:51:55+00:00,app_rank,descript,rank,28,29
