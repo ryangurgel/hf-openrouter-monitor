@@ -438,3 +438,17 @@ ts,type,entity,field,old,new
 2027-01-01T09:51:55+00:00,app_rank,"Hello Minds, powered by Ethoswarm",rank,22,23
 2027-01-01T09:51:55+00:00,app_rank,nous-research-api,rank,29,28
 2027-01-01T09:51:55+00:00,app_rank,descript,rank,28,29
+2027-01-01T18:02:21+00:00,app_rank,hermes-agent,rank,5,4
+2027-01-01T18:02:21+00:00,app_rank,claude-code,rank,4,5
+2027-01-01T18:02:21+00:00,app_rank,kilo-code,rank,7,6
+2027-01-01T18:02:21+00:00,app_rank,DeepSeek Harness,rank,11,10
+2027-01-01T18:02:21+00:00,app_rank,codex,rank,10,11
+2027-01-01T18:02:21+00:00,app_rank,isekai-zero,rank,17,15
+2027-01-01T18:02:21+00:00,app_rank,Catalog Insights,rank,19,16
+2027-01-01T18:02:21+00:00,app_rank,openhands,rank,18,17
+2027-01-01T18:02:21+00:00,app_rank,HighLevel,rank,16,18
+2027-01-01T18:02:21+00:00,app_rank,ARTEX,rank,21,20
+2027-01-01T18:02:21+00:00,app_rank,Sekai Agent,rank,20,21
+2027-01-01T18:02:21+00:00,app_entered,Orbio,rank,fora,28
+2027-01-01T18:02:21+00:00,app_rank,nous-research-api,rank,28,30
+2027-01-01T18:02:21+00:00,app_left,descript,rank,29,fora
