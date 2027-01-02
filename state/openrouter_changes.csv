@@ -463,3 +463,15 @@ ts,type,entity,field,old,new
 2027-01-01T23:45:20+00:00,app_rank,HackerAI,rank,22,20
 2027-01-01T23:45:20+00:00,app_entered,Freebuff,rank,fora,29
 2027-01-01T23:45:20+00:00,app_left,nous-research-api,rank,30,fora
+2027-01-02T05:44:14+00:00,app_rank,codex,rank,12,11
+2027-01-02T05:44:14+00:00,app_rank,omp,rank,13,12
+2027-01-02T05:44:14+00:00,app_rank,portkey-ai,rank,11,13
+2027-01-02T05:44:14+00:00,app_rank,isekai-zero,rank,16,15
+2027-01-02T05:44:14+00:00,app_rank,Catalog Insights,rank,15,16
+2027-01-02T05:44:14+00:00,app_rank,HighLevel,rank,18,17
+2027-01-02T05:44:14+00:00,app_rank,openhands,rank,17,18
+2027-01-02T05:44:14+00:00,app_rank,HackerAI,rank,20,19
+2027-01-02T05:44:14+00:00,app_rank,ARTEX,rank,19,20
+2027-01-02T05:44:14+00:00,app_rank,"Hello Minds, powered by Ethoswarm",rank,23,22
+2027-01-02T05:44:14+00:00,app_rank,Orbio,rank,28,26
+2027-01-02T05:44:14+00:00,app_rank,Freebuff,rank,29,28
