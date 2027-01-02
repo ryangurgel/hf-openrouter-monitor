@@ -475,3 +475,8 @@ ts,type,entity,field,old,new
 2027-01-02T05:44:14+00:00,app_rank,"Hello Minds, powered by Ethoswarm",rank,23,22
 2027-01-02T05:44:14+00:00,app_rank,Orbio,rank,28,26
 2027-01-02T05:44:14+00:00,app_rank,Freebuff,rank,29,28
+2027-01-02T12:40:47+00:00,app_rank,openclaw,rank,14,13
+2027-01-02T12:40:47+00:00,app_rank,portkey-ai,rank,13,14
+2027-01-02T12:40:47+00:00,app_entered,ReviewDigest Pipeline,rank,fora,24
+2027-01-02T12:40:47+00:00,app_rank,Orbio,rank,26,27
+2027-01-02T12:40:47+00:00,app_left,Freebuff,rank,28,fora
